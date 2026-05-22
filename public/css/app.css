@@ -1,0 +1,410 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* font-family: ; */
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(2, 47, 68);
+
+}
+
+.container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    padding: 15px 0px;
+    color: white;
+    border-bottom: 1px solid rgb(87, 128, 147);
+
+    /*  ?this is a title*/
+    .devho {
+        color: rgb(165, 238, 9);
+        font-family: "Orbitron", sans-serif;
+    }
+
+    /* ?this is nav bar */
+    .nav-bar {
+        display: flex;
+        gap: 40px;
+
+        /* ?this is a list in navbar */
+        .list-navbar {
+            text-decoration: none;
+            color: white;
+            border: 2px solid;
+
+            padding: 8px;
+        }
+
+        .list-navbar:hover {
+            box-shadow: 4px 4px 0px 0px rgba(165, 238, 9, 0.9);
+            border-color: rgba(165, 238, 9, 1);
+            color: rgb(165, 238, 9);
+        }
+
+    }
+}
+
+/* ?this is main */
+.container-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+/*! section one */
+.section-one {
+    width: 90%;
+    margin-top: 50px;
+    /* height: 350px; */
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* align-items: center; */
+    /* justify-content: space-between; */
+    gap: 20px;
+
+    /* todo this is box one */
+    .section-one-box-one {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        /* width: 55%; */
+        padding: 10px;
+        gap: 20px;
+        background-color: rgb(252, 239, 231);
+
+        /*? this is a ttitle */
+        .box-one {
+            width: 96%;
+            height: 85%;
+            font-size: 30px;
+            color: rgb(0, 23, 32);
+            /* padding-bottom: 100px; */
+
+        }
+
+        /* ?this is a date */
+        .box-two {
+            width: 90%;
+            height: 15%;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            justify-content: space-between;
+            flex-direction: row;
+            border-top: 1px solid rgb(7, 19, 25);
+
+        }
+
+    }
+
+    /*todo this is box two */
+    .section-one-box-two {
+        background-color: rgb(182, 233, 252);
+        display: grid;
+        grid-template-columns: 230px 1fr;
+        /* padding: 20px; */
+        /* gap: 20px; */
+        font-size: 12px;
+
+        /* ?this box */
+        .box-one-sec2 {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 10px;
+
+            /* todo this is box inside */
+            .box-one-sec2-1 {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+        }
+
+        /* ?this is avatar */
+
+    }
+
+    .image-avatar {
+        position: relative;
+        overflow: hidden;
+
+        .avatar {
+            position: absolute;
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+
+        }
+    }
+}
+
+.btn-view {
+    display: flex;
+    width: 150px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(182, 233, 252);
+    color: black;
+    padding: 10px;
+    /* position: absolute; */
+    /* bottom: 10px; */
+}
+
+/* !section two */
+.section-two {
+    padding-bottom: 30px;
+    color: white;
+    width: 90%;
+    margin-top: 50px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    /* align-items: start; */
+    /* ?title */
+}
+
+/* ?this is box cards */
+.container-card-sec-2 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+    /* ?card */
+    .card-sec-2 {
+        font-size: 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+        border: 2px solid white;
+
+    }
+
+    .card-sec-2:hover {
+        box-shadow: 4px 4px 0px 0px rgba(113, 122, 94, 0.9);
+        border-color: rgb(160, 180, 115);
+        color: rgb(240, 243, 235);
+
+    }
+}
+
+.title {
+    color: rgb(143, 180, 85);
+}
+
+/* !section three */
+.section-three {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 90%;
+
+
+    /* ?this is image */
+    .box-image-sec-3 {
+        width: 100%;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    /* ?this is a container cards */
+    .container-cards-sec-3 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+
+        /*! this is a cad sec 3  */
+        .box-card {
+            border: 1px solid rgb(7, 19, 25);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+            color: white;
+            font-size: 13px;
+
+            /* ?this is div  */
+            .para {
+                width: 90%;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                padding: 10px 0px;
+
+            }
+
+            .para-2 {
+                width: 90%;
+                border-top: 1px solid rgb(7, 19, 25);
+                padding: 10px 0px;
+            }
+
+        }
+
+    }
+
+}
+
+/* !section-four */
+
+/* todo tickets section  */
+.tickets {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tickets h3 {
+ color: rgb(143, 180, 85);
+    padding: 20px 0;
+}
+
+.ticket {
+    background: #fec9c3;
+    width: 100%;
+    height: 150px;
+    display: flex;
+    /* padding: 20px ; */
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.ticket-color1 {
+    background-color: #ffe7bb;
+}
+
+.ticket-color2 {
+    background-color: #bbd9ff;
+}
+
+.ticket-color3 {
+    background-color: #ccc4fd;
+}
+
+.ticket-badge {
+    background: #001a23;
+    width: 2.9%;
+    height: 100%;
+    padding: 1.5rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fec9c3;
+}
+
+.ticket-badge span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 1rem;
+}
+
+.ticket-main {
+    flex-grow: 1;
+    padding: 1rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    border-right: 2px dashed black;
+}
+
+.ticket-main h2 {
+    font-size: 1.7rem;
+}
+
+.ticket-para {
+    font-weight: 550;
+}
+
+.ticket-para-span {
+    color: rgb(61, 59, 59);
+    font-weight: 400;
+}
+
+.ticket-main a {
+    text-decoration: none;
+    color: rgb(61, 59, 59);
+}
+
+.ticket-date {
+    padding: 10px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.head-hour {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.code-bar {
+    width: 50px;
+/* width: 5rem; */
+height: 50px;
+}
+
+.ticket-btn button {
+    background: transparent;
+    outline: none;
+    border: none;
+    border: 1px solid gray;
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 3px 4px 0px 0px white;
+    margin: 2rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.ticket-btn {
+    display: flex;
+    justify-content: center;
+}
+
+.ticket-btn button:hover {
+    border-color: var(--main-color);
+    color: var(--main-color);
+    box-shadow: 3px 4px 0px 0px var(--main-color);
+    transform: translateY(-5px);
+}
+
+@media (min-width: 300px) and (max-width: 800px){
+    .container-header,
+    .container-main,
+    .section-one,
+    .section-two,
+    .section-three {
+        width: 100vw;
+        justify-items: center;
+        display: grid;
+        grid-template-columns: 1fr;
+        
+    }
+}
